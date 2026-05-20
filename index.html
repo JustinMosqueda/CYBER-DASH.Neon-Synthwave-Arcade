@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CYBER DASH // Neon Synthwave Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="start-screen" class="overlay">
+            <h1>Cyber Dash</h1>
+            <p>Navigate the neon grid. Avoid security firewalls (<span class="pink-text">Pink Bars</span>). Collect data matrices (<span class="yellow-text">Yellow Cubes</span>) for multipliers.</p>
+            <p>Controls: <span class="highlight">UP Arrow / W</span> to jump, <span class="highlight">DOWN Arrow / S</span> to duck/fast-fall.</p>
+            <button id="start-btn" class="btn">Play</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h2>System Crash</h2>
+            <p>Score: <span id="final-score" class="highlight">0</span></p>
+            <p>Max Level Reached: <span id="final-level" class="cyan-text">1</span></p>
+            <p>High Score: <span id="high-score" class="purple-text">0</span></p>
+            <button id="restart-btn" class="btn">Restart</button>
+        </div>
+
+        <div id="touch-controls">
+            <div id="touch-jump" class="touch-btn">JUMP</div>
+            <div id="touch-duck" class="touch-btn">DUCK</div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
